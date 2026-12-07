@@ -1,80 +1,40 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="sammyyakk — terminal boot sequence"/>
-
-<a href="https://github.com/sammyyakk">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=00FF9C&center=true&vCenter=true&width=720&lines=writing+LLVM+passes+at+3am;teaching+graphs+to+read+genomes;agents+that+watch+other+agents;virtualizing+things+that+shouldn't+be;shipping+in+silence.+ask+me+why." alt="typing"/>
-</a>
-
-<br/>
-
-<a href="https://linkedin.com/in/sammyyakk"><img src="https://img.shields.io/badge/LinkedIn-05070a?style=for-the-badge&logo=linkedin&logoColor=00ff9c" alt="LinkedIn"/></a>
-<a href="https://x.com/sammyyakk"><img src="https://img.shields.io/badge/X-05070a?style=for-the-badge&logo=x&logoColor=00ff9c" alt="X"/></a>
-<a href="https://instagram.com/sammyyakk"><img src="https://img.shields.io/badge/Instagram-05070a?style=for-the-badge&logo=instagram&logoColor=00ff9c" alt="Instagram"/></a>
-<a href="https://youtube.com/@sammyyakk"><img src="https://img.shields.io/badge/YouTube-05070a?style=for-the-badge&logo=youtube&logoColor=00ff9c" alt="YouTube"/></a>
-<a href="mailto:sammyyakk@gmail.com"><img src="https://img.shields.io/badge/Encrypted_channel-05070a?style=for-the-badge&logo=gmail&logoColor=ff2e4d" alt="Email"/></a>
-
-</div>
-
-<br/>
-
-```console
-guest@void:~$ whoami --verbose
-
-  alias       sammyyakk
-  role        builder of things across the stack — silicon to cloud
-  focus       compilers · low-level virtualization · ML systems · bio-compute
-  learning    MLOps, the hard way
-  status      ██████████████ (redacted until launch)
-  policy      ship first. explain later. maybe.
-```
-
-<img src="assets/ops.svg" width="100%" alt="active operations — mostly classified"/>
-
-<br/>
-
-### `$ cat arsenal.txt`
-
-<div align="center">
-
-**systems & languages**<br/>
-<img src="https://skillicons.dev/icons?i=c,cpp,py,ts,js,kotlin,linux,arch,bash&theme=dark" alt="systems"/>
-
-**machine intelligence**<br/>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="ml"/>
-
-**interfaces**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,flutter,electron,figma&theme=dark" alt="frontend"/>
-
-**infrastructure & data**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,django,fastapi,flask,docker,nginx,aws,cloudflare,mongodb,mysql,sqlite,prisma,firebase,git,raspberrypi&perline=15&theme=dark" alt="infra"/>
-
-</div>
-
-<br/>
-
-### `$ tail -f /var/log/signal`
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.shion.dev/api?username=sammyyakk&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&bg_color=05070a&title_color=00ff9c&text_color=c9d4df&icon_color=00ff9c&border_color=14301f&border_radius=14" alt="stats"/>
-<img height="170" src="https://streak-stats.demolab.com/?user=sammyyakk&background=05070a&border=14301f&stroke=14301f&ring=00ff9c&fire=ff2e4d&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00ff9c&sideLabels=c9d4df&dates=5c6f80&border_radius=14" alt="streak"/>
+<img src="assets/hero.svg" width="100%" alt="sammyyakk"/>
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sammyyakk/sammyyakk/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sammyyakk/sammyyakk/output/snake.svg"/>
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/sammyyakk/sammyyakk/output/snake-dark.svg" width="100%"/>
-</picture>
+<sub>building at the edge of machine learning, autonomous agents and biology.<br/>most of it unannounced.</sub>
+
+<br/><br/>
+
+<a href="https://linkedin.com/in/sammyyakk">linkedin</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://x.com/sammyyakk">x</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://instagram.com/sammyyakk">instagram</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://youtube.com/@sammyyakk">youtube</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:sammyyakk@gmail.com">mail</a>
 
 </div>
 
 <br/>
 
-<img src="assets/footer.svg" width="100%" alt="end of transmission"/>
+```text
+now
+  01   agents that operate other software ................ unannounced
+  02   graph learning on genomes ......................... in research
+  03   health systems for frontline workers .............. shipped
+  04   ████████████ ...................................... soon
+```
+
+<br/>
 
 <div align="center">
-<sub>visitors who made it this far</sub><br/>
-<img src="https://komarev.com/ghpvc/?username=sammyyakk&color=05070a&style=for-the-badge&label=SIGNALS+RECEIVED" alt="visits"/>
+
+<img src="https://skillicons.dev/icons?i=py,c,cpp,ts,js,kotlin,pytorch,tensorflow,sklearn,opencv,react,nextjs,tailwind,threejs,flutter,electron,nodejs,django,fastapi,flask,docker,nginx,aws,cloudflare,mongodb,mysql,sqlite,prisma,firebase,figma,git,linux,raspberrypi&perline=11&theme=dark" alt="skills"/>
+
+<br/><br/>
+
+<img height="165" src="https://github-readme-stats.shion.dev/api?username=sammyyakk&show_icons=true&include_all_commits=true&count_private=true&hide_title=true&hide_border=true&bg_color=000000&text_color=c9d1d9&icon_color=9fb4ff&title_color=ffffff&border_radius=16" alt="stats"/>
+<img height="165" src="https://streak-stats.demolab.com/?user=sammyyakk&hide_border=true&background=000000&ring=9fb4ff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=9fb4ff&sideLabels=c9d1d9&dates=7d8590&stroke=1b2030&border_radius=16" alt="streak"/>
+
+<br/>
+
+<img height="150" src="https://github-readme-stats.shion.dev/api/top-langs/?username=sammyyakk&layout=compact&langs_count=8&hide_border=true&bg_color=000000&text_color=c9d1d9&title_color=ffffff&border_radius=16" alt="languages"/>
+
 </div>
