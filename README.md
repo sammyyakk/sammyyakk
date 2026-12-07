@@ -1,26 +1,80 @@
-# 💫 About Me:
-🔭 I’m currently working on LLVMs<br>🤝 I’m looking for help with Low Level Virtualization<br>🌱 I’m currently learning MLOPs<br>⚡ Fun fact, I am high 24/7
+<div align="center">
 
+<img src="assets/hero.svg" width="100%" alt="sammyyakk — terminal boot sequence"/>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/sammyyakk) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sammyyakk) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sammyyakk) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/sammyyakk) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@sammyyakk) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sammyyakk@gmail.com) 
+<a href="https://github.com/sammyyakk">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=00FF9C&center=true&vCenter=true&width=720&lines=writing+LLVM+passes+at+3am;teaching+graphs+to+read+genomes;agents+that+watch+other+agents;virtualizing+things+that+shouldn't+be;shipping+in+silence.+ask+me+why." alt="typing"/>
+</a>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=for-the-badge) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=sammyyakk&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=sammyyakk&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=sammyyakk&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/>
 
----
-[![](https://komarev.com/ghpvc/?username=sammyyakk&icon=0&color=0)](https://visitcount.itsvg.in)
+<a href="https://linkedin.com/in/sammyyakk"><img src="https://img.shields.io/badge/LinkedIn-05070a?style=for-the-badge&logo=linkedin&logoColor=00ff9c" alt="LinkedIn"/></a>
+<a href="https://x.com/sammyyakk"><img src="https://img.shields.io/badge/X-05070a?style=for-the-badge&logo=x&logoColor=00ff9c" alt="X"/></a>
+<a href="https://instagram.com/sammyyakk"><img src="https://img.shields.io/badge/Instagram-05070a?style=for-the-badge&logo=instagram&logoColor=00ff9c" alt="Instagram"/></a>
+<a href="https://youtube.com/@sammyyakk"><img src="https://img.shields.io/badge/YouTube-05070a?style=for-the-badge&logo=youtube&logoColor=00ff9c" alt="YouTube"/></a>
+<a href="mailto:sammyyakk@gmail.com"><img src="https://img.shields.io/badge/Encrypted_channel-05070a?style=for-the-badge&logo=gmail&logoColor=ff2e4d" alt="Email"/></a>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<br/>
 
----
-[![](https://visitcount.itsvg.in/api?id=sammyyakk&icon=0&color=0)](https://visitcount.itsvg.in)
+```console
+guest@void:~$ whoami --verbose
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+  alias       sammyyakk
+  role        builder of things across the stack — silicon to cloud
+  focus       compilers · low-level virtualization · ML systems · bio-compute
+  learning    MLOps, the hard way
+  status      ██████████████ (redacted until launch)
+  policy      ship first. explain later. maybe.
+```
+
+<img src="assets/ops.svg" width="100%" alt="active operations — mostly classified"/>
+
+<br/>
+
+### `$ cat arsenal.txt`
+
+<div align="center">
+
+**systems & languages**<br/>
+<img src="https://skillicons.dev/icons?i=c,cpp,py,ts,js,kotlin,linux,arch,bash&theme=dark" alt="systems"/>
+
+**machine intelligence**<br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="ml"/>
+
+**interfaces**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,flutter,electron,figma&theme=dark" alt="frontend"/>
+
+**infrastructure & data**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,django,fastapi,flask,docker,nginx,aws,cloudflare,mongodb,mysql,sqlite,prisma,firebase,git,raspberrypi&perline=15&theme=dark" alt="infra"/>
+
+</div>
+
+<br/>
+
+### `$ tail -f /var/log/signal`
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.shion.dev/api?username=sammyyakk&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&bg_color=05070a&title_color=00ff9c&text_color=c9d4df&icon_color=00ff9c&border_color=14301f&border_radius=14" alt="stats"/>
+<img height="170" src="https://streak-stats.demolab.com/?user=sammyyakk&background=05070a&border=14301f&stroke=14301f&ring=00ff9c&fire=ff2e4d&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00ff9c&sideLabels=c9d4df&dates=5c6f80&border_radius=14" alt="streak"/>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sammyyakk/sammyyakk/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sammyyakk/sammyyakk/output/snake.svg"/>
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/sammyyakk/sammyyakk/output/snake-dark.svg" width="100%"/>
+</picture>
+
+</div>
+
+<br/>
+
+<img src="assets/footer.svg" width="100%" alt="end of transmission"/>
+
+<div align="center">
+<sub>visitors who made it this far</sub><br/>
+<img src="https://komarev.com/ghpvc/?username=sammyyakk&color=05070a&style=for-the-badge&label=SIGNALS+RECEIVED" alt="visits"/>
+</div>

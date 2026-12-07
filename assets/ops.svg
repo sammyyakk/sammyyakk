@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 492" width="100%" role="img" aria-label="active operations">
+<defs><style>
+.t{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:14px}
+.h{font-size:11px;letter-spacing:3px;fill:#5c6f80}
+.cur{animation:blink 1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+.red{animation:redact 7s ease-in-out infinite}
+@keyframes redact{0%,70%,100%{opacity:1}75%,90%{opacity:.15}}
+.stamp{animation:stamp 9s ease-out infinite;transform-origin:780px 52px}
+@keyframes stamp{0%,8%{opacity:0;transform:scale(2.2) rotate(-8deg)}12%,92%{opacity:.9;transform:scale(1) rotate(-8deg)}100%{opacity:0;transform:scale(1) rotate(-8deg)}}
+.pulse{animation:pulse 1.6s ease-in-out infinite} @keyframes pulse{50%{opacity:.3}}
+</style></defs>
+<rect width="900" height="492" rx="14" fill="#05070a"/>
+<rect x=".5" y=".5" width="899" height="491" rx="14" fill="none" stroke="#14301f"/>
+<text x="32" y="44" class="t" fill="#00ff9c" font-size="16" font-weight="700">~/operations</text>
+<text x="32" y="66" class="t" fill="#5c6f80" font-size="12">$ ls -la --redacted  ·  7 entries  ·  details on a need-to-know basis</text>
+<g class="stamp"><rect x="690" y="30" width="180" height="44" rx="4" fill="none" stroke="#ff2e4d" stroke-width="3"/>
+<text x="780" y="60" text-anchor="middle" class="t" fill="#ff2e4d" font-size="20" font-weight="800" letter-spacing="4">TOP SECRET</text></g>
+<text x="32" y="106" class="t h">OP</text><text x="78" y="106" class="t h">CODENAME</text><text x="210" y="106" class="t h">SECTOR</text>
+<text x="490" y="106" class="t h">LANG</text><text x="556" y="106" class="t h">PROGRESS</text><text x="760" y="106" class="t h">STATUS</text>
+<line x1="32" y1="116" x2="868" y2="116" stroke="#14301f"/>
+
+<text x="32" y="150" class="t" fill="#5c6f80">01</text>
+<text x="78" y="150" class="t" fill="#0e4d34" font-weight="700" opacity="0">WK1=DE#<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.0000;0.0001;0.0150;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="150" class="t" fill="#0e4d34" font-weight="700" opacity="0">GZ&amp;D8PC<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.0150;0.0151;0.0300;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="150" class="t" fill="#0e4d34" font-weight="700" opacity="0">F32ERF$<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.0300;0.0301;0.0450;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="150" class="t" fill="#0e4d34" font-weight="700" opacity="0">3D%HQ++<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.0450;0.0451;0.0600;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="150" class="t" fill="#0e4d34" font-weight="700" opacity="0">&amp;D%&amp;1DQ<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.0600;0.0601;0.0750;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="150" class="t" fill="#00ff9c" font-weight="700" opacity="0">PHANTOM<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.0750;0.0751;0.96;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="210" y="150" class="t" fill="#c9d4df">embedded · power telemetry</text>
+<text x="490" y="150" class="t" fill="#00e5ff">C++</text>
+<rect x="556" y="140" width="170" height="8" rx="4" fill="#0f1a14"/><rect x="556" y="140" width="0" height="8" rx="4" fill="#00ff9c"><animate attributeName="width" values="0;139;139" keyTimes="0;.25;1" dur="8s" begin="0.00s" repeatCount="indefinite"/></rect>
+<circle class="pulse" cx="764" cy="145" r="4" fill="#00ff9c" style="animation-delay:0.0s"/><text x="776" y="150" class="t" fill="#00ff9c" font-size="12" letter-spacing="1">ACTIVE</text>
+<line x1="32" y1="166" x2="868" y2="166" stroke="#0d1612"/>
+<text x="32" y="194" class="t" fill="#5c6f80">02</text>
+<text x="78" y="194" class="t" fill="#0e4d34" font-weight="700" opacity="0">C$JU2K<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.0563;0.0564;0.0713;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="194" class="t" fill="#0e4d34" font-weight="700" opacity="0">#H%V$M<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.0713;0.0714;0.0862;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="194" class="t" fill="#0e4d34" font-weight="700" opacity="0">G&amp;%+NZ<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.0862;0.0863;0.1013;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="194" class="t" fill="#0e4d34" font-weight="700" opacity="0">G$E%D*<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.1013;0.1014;0.1162;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="194" class="t" fill="#0e4d34" font-weight="700" opacity="0">P7#3W5<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.1162;0.1163;0.1313;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="194" class="t" fill="#00ff9c" font-weight="700" opacity="0">GNNOME<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1313;0.1313;0.96;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="210" y="194" class="t" fill="#c9d4df">graph nets × genomics</text>
+<text x="490" y="194" class="t" fill="#00e5ff">PY</text>
+<rect x="556" y="184" width="170" height="8" rx="4" fill="#0f1a14"/><rect x="556" y="184" width="0" height="8" rx="4" fill="#00ff9c"><animate attributeName="width" values="0;114;114" keyTimes="0;.25;1" dur="8s" begin="0.45s" repeatCount="indefinite"/></rect>
+<circle class="pulse" cx="764" cy="189" r="4" fill="#00ff9c" style="animation-delay:0.2s"/><text x="776" y="194" class="t" fill="#00ff9c" font-size="12" letter-spacing="1">ACTIVE</text>
+<line x1="32" y1="210" x2="868" y2="210" stroke="#0d1612"/>
+<text x="32" y="238" class="t" fill="#5c6f80">03</text>
+<text x="78" y="238" class="t" fill="#0e4d34" font-weight="700" opacity="0">&amp;5ZVRM<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.1125;0.1126;0.1275;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="238" class="t" fill="#0e4d34" font-weight="700" opacity="0">RF%V97<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.1275;0.1276;0.1425;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="238" class="t" fill="#0e4d34" font-weight="700" opacity="0">X4U@EH<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.1425;0.1426;0.1575;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="238" class="t" fill="#0e4d34" font-weight="700" opacity="0">82LXK7<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.1575;0.1576;0.1725;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="238" class="t" fill="#0e4d34" font-weight="700" opacity="0">2C?E$%<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.1725;0.1726;0.1875;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="238" class="t" fill="#00ff9c" font-weight="700" opacity="0">ORACLE<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1875;0.1876;0.96;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="210" y="238" class="t" fill="#c9d4df">agentic observability</text>
+<text x="490" y="238" class="t" fill="#00e5ff">PY</text>
+<rect x="556" y="228" width="170" height="8" rx="4" fill="#0f1a14"/><rect x="556" y="228" width="0" height="8" rx="4" fill="#00ff9c"><animate attributeName="width" values="0;126;126" keyTimes="0;.25;1" dur="8s" begin="0.90s" repeatCount="indefinite"/></rect>
+<circle class="pulse" cx="764" cy="233" r="4" fill="#00ff9c" style="animation-delay:0.4s"/><text x="776" y="238" class="t" fill="#00ff9c" font-size="12" letter-spacing="1">ACTIVE</text>
+<line x1="32" y1="254" x2="868" y2="254" stroke="#0d1612"/>
+<text x="32" y="282" class="t" fill="#5c6f80">04</text>
+<text x="78" y="282" class="t" fill="#0e4d34" font-weight="700" opacity="0">WXY@7<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.1688;0.1689;0.1838;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="282" class="t" fill="#0e4d34" font-weight="700" opacity="0">&amp;5EFT<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.1838;0.1839;0.1988;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="282" class="t" fill="#0e4d34" font-weight="700" opacity="0">6?EDV<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.1988;0.1988;0.2137;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="282" class="t" fill="#0e4d34" font-weight="700" opacity="0">=%4U0<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.2137;0.2138;0.2288;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="282" class="t" fill="#0e4d34" font-weight="700" opacity="0">?YB5Y<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.2288;0.2288;0.2438;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="282" class="t" fill="#00ff9c" font-weight="700" opacity="0">AASHA<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2438;0.2439;0.96;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="210" y="282" class="t" fill="#c9d4df">public-health infra</text>
+<text x="490" y="282" class="t" fill="#00e5ff">TS</text>
+<rect x="556" y="272" width="170" height="8" rx="4" fill="#0f1a14"/><rect x="556" y="272" width="0" height="8" rx="4" fill="#00e5ff"><animate attributeName="width" values="0;155;155" keyTimes="0;.25;1" dur="8s" begin="1.35s" repeatCount="indefinite"/></rect>
+<circle class="pulse" cx="764" cy="277" r="4" fill="#00e5ff" style="animation-delay:0.6s"/><text x="776" y="282" class="t" fill="#00e5ff" font-size="12" letter-spacing="1">DEPLOYED</text>
+<line x1="32" y1="298" x2="868" y2="298" stroke="#0d1612"/>
+<text x="32" y="326" class="t" fill="#5c6f80">05</text>
+<text x="78" y="326" class="t" fill="#0e4d34" font-weight="700" opacity="0">L*H7DP<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.2250;0.2251;0.2400;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="326" class="t" fill="#0e4d34" font-weight="700" opacity="0">UJR117<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.2400;0.2401;0.2550;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="326" class="t" fill="#0e4d34" font-weight="700" opacity="0">FL41$T<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.2550;0.2551;0.2700;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="326" class="t" fill="#0e4d34" font-weight="700" opacity="0">J3$T2Y<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.2700;0.2701;0.2850;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="326" class="t" fill="#0e4d34" font-weight="700" opacity="0">0QKFMK<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.2850;0.2851;0.3000;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="78" y="326" class="t" fill="#00ff9c" font-weight="700" opacity="0">UNVEIL<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3000;0.3001;0.96;1" dur="8s" repeatCount="indefinite" calcMode="discrete"/></text>
+<rect class="red" x="210" y="313" width="200" height="17" fill="#1a1f26"/>
+<text x="490" y="326" class="t" fill="#00e5ff">PY</text>
+<rect x="556" y="316" width="170" height="8" rx="4" fill="#0f1a14"/><rect x="556" y="316" width="0" height="8" rx="4" fill="#ffbd2e"><animate attributeName="width" values="0;76;76" keyTimes="0;.25;1" dur="8s" begin="1.80s" repeatCount="indefinite"/></rect>
+<circle class="pulse" cx="764" cy="321" r="4" fill="#ffbd2e" style="animation-delay:0.8s"/><text x="776" y="326" class="t" fill="#ffbd2e" font-size="12" letter-spacing="1">STEALTH</text>
+<line x1="32" y1="342" x2="868" y2="342" stroke="#0d1612"/>
+<text x="32" y="370" class="t" fill="#5c6f80">06</text>
+<rect class="red" x="78" y="357" width="96" height="17" fill="#1a1f26"/><text x="78" y="370" class="t" fill="#ff2e4d" opacity=".0">██</text>
+<text x="210" y="370" class="t" fill="#c9d4df">compiler passes / LLVM IR</text>
+<text x="490" y="370" class="t" fill="#00e5ff">C++</text>
+<rect x="556" y="360" width="170" height="8" rx="4" fill="#0f1a14"/><rect x="556" y="360" width="0" height="8" rx="4" fill="#ff2e4d"><animate attributeName="width" values="0;65;65" keyTimes="0;.25;1" dur="8s" begin="2.25s" repeatCount="indefinite"/></rect>
+<circle class="pulse" cx="764" cy="365" r="4" fill="#ff2e4d" style="animation-delay:1.0s"/><text x="776" y="370" class="t" fill="#ff2e4d" font-size="12" letter-spacing="1">CLASSIFIED</text>
+<line x1="32" y1="386" x2="868" y2="386" stroke="#0d1612"/>
+<text x="32" y="414" class="t" fill="#5c6f80">07</text>
+<rect class="red" x="78" y="401" width="96" height="17" fill="#1a1f26"/><text x="78" y="414" class="t" fill="#ff2e4d" opacity=".0">██</text>
+<text x="210" y="414" class="t" fill="#c9d4df">low-level virtualization</text>
+<text x="490" y="414" class="t" fill="#00e5ff">C</text>
+<rect x="556" y="404" width="170" height="8" rx="4" fill="#0f1a14"/><rect x="556" y="404" width="0" height="8" rx="4" fill="#ff2e4d"><animate attributeName="width" values="0;36;36" keyTimes="0;.25;1" dur="8s" begin="2.70s" repeatCount="indefinite"/></rect>
+<circle class="pulse" cx="764" cy="409" r="4" fill="#ff2e4d" style="animation-delay:1.2s"/><text x="776" y="414" class="t" fill="#ff2e4d" font-size="12" letter-spacing="1">CLASSIFIED</text>
+<line x1="32" y1="430" x2="868" y2="430" stroke="#0d1612"/>
+<text x="32" y="470" class="t" fill="#5c6f80" font-size="12">$ cat op-06/README.md  →  <tspan fill="#ff2e4d">permission denied</tspan><tspan class="cur" fill="#00ff9c"> █</tspan></text></svg>
